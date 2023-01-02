@@ -1,19 +1,34 @@
-Dia 1:
+### Dia 1: 02 de janeiro de 2023
+**Progresso do dia:**
+Refatorei o código do projeto "Paginação de lista" e adicionei funcionalidades a partir de regras de negócio.
 
-Dia 2:
+**Aprendizados**
 
-Dia 3:
+Refatorando:
+* Legibilidade do código usando menores funções com nomes semânticos;
+Requisição da API:
+* Mudança do arquivo pertencente ao componente para o arquivo-pai e transmitindo valores através de parâmetros;
 
-Dia 4:
+Regras de negócio: 
+* não deve existir opção de "próxima página" na última página;
+* não deve existir opção de "página anterior" na primeira página;
 
-Dia 5:
+**Link do repositório do projeto trabalhado:** [Paginação de lista](https://github.com/kasvrol/paginacao-de-lista-com-nextjs)
 
-Dia 6:
+### Dia 2:
 
-Dia 7:
+### Dia 3:
 
-Dia 8:
+### Dia 4:
 
-Dia 9:
+### Dia 5:
 
-Dia 10:
+### Dia 6:
+
+### Dia 7:
+
+### Dia 8:
+
+### Dia 9:
+
+### Dia 10:
