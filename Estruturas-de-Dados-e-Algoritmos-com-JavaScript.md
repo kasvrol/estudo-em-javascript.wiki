@@ -1,20 +1,20 @@
 
-Dia 1:
+Capítulo 1:
 
-Dia 2:
+Capítulo 2:
 
-Dia 3:
+Capítulo 3:
 
-Dia 4:
+Capítulo 4:
 
-Dia 5:
+Capítulo 5:
 
-Dia 6:
+Capítulo 6:
 
-Dia 7:
+Capítulo 7:
 
-Dia 8:
+Capítulo 8:
 
-Dia 9:
+Capítulo 9:
 
-Dia 10:
+Capítulo 10:
