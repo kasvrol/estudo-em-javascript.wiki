@@ -33,10 +33,15 @@ Prototype Inheritance:
 * quando um objeto recebe outro objeto como herança, ele também herda suas respectivas chaves e valores como estão no objeto pai.
 
 **Artigos lidos:**
+
 [Hoisting](https://medium.com/devzera/o-que-%C3%A9-hoisting-em-javascript-b8c629178518)
+
 [Primitive Types](https://developer.mozilla.org/en-US/docs/Glossary/Primitive)
+
 [Data Types](https://www.w3schools.com/js/js_datatypes.asp)
+
 [Data Structures](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Data_structures)
+
 [Prototype Inheritance](https://www.geeksforgeeks.org/explain-prototype-inheritance-in-javascript/)
 
 
