@@ -15,7 +15,30 @@ Regras de negócio:
 
 **Link do repositório do projeto trabalhado:** [Paginação de lista](https://github.com/kasvrol/paginacao-de-lista-com-nextjs)
 
-### Dia 2:
+### Dia 2: 03 de janeiro de 2023
+**Progresso do dia:**
+Segui o roadmap a partir dos conhecimentos que eu não havia estudado anteriormente, os capítulos pelos quais passei foram: hoisting, primitive types, data structures, prototype inheritance.
+
+**Aprendizados**
+
+Hoisting:
+* O Hoisting permite que você execute funções antes das suas declarações;
+
+Primitive Types:
+* Variaveis primitivas não podem ser modificadas, apenas alteradas. São primitivas: string, number, boolean, null e undefined;
+* Não primitivas podem ser modificadas a qualquer momento, como objeto e array.
+
+Prototype Inheritance: 
+* Tipo de herança no javascript;
+* quando um objeto recebe outro objeto como herança, ele também herda suas respectivas chaves e valores como estão no objeto pai.
+
+**Artigos lidos:**
+[Hoisting](https://medium.com/devzera/o-que-%C3%A9-hoisting-em-javascript-b8c629178518)
+[Primitive Types](https://developer.mozilla.org/en-US/docs/Glossary/Primitive)
+[Data Types](https://www.w3schools.com/js/js_datatypes.asp)
+[Data Structures](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Data_structures)
+[Prototype Inheritance](https://www.geeksforgeeks.org/explain-prototype-inheritance-in-javascript/)
+
 
 ### Dia 3:
 
