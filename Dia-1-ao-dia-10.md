@@ -32,6 +32,10 @@ Prototype Inheritance:
 * Tipo de herança no javascript;
 * quando um objeto recebe outro objeto como herança, ele também herda suas respectivas chaves e valores como estão no objeto pai.
 
+**Código desenvolvido:**
+
+[prototype inheritance](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/segundoDia.js)
+
 **Artigos lidos:**
 
 [Hoisting](https://medium.com/devzera/o-que-%C3%A9-hoisting-em-javascript-b8c629178518)
