@@ -47,20 +47,3 @@ Prototype Inheritance:
 [Data Structures](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Data_structures)
 
 [Prototype Inheritance](https://www.geeksforgeeks.org/explain-prototype-inheritance-in-javascript/)
-
-
-### Dia 3:
-
-### Dia 4:
-
-### Dia 5:
-
-### Dia 6:
-
-### Dia 7:
-
-### Dia 8:
-
-### Dia 9:
-
-### Dia 10:
