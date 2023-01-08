@@ -14,16 +14,20 @@ HTML:
 
 **Link do repositório do projeto trabalhado:**  [reactNativePrimeirosPassos](https://github.com/kasvrol/reactNativePrimeirosPassos)
 
-### Dia 4:
+### Dia 4: 08 de janeiro de 2023
 
-### Dia 5:
+**Progresso do dia:**
 
-### Dia 6:
+Estudo do tópico **Programação orientada a objetos em javascript** do **capítulo 1: javascript - uma visão geral rápida** e do tópico **ECMAScript ou TypeScript**, **ES6, ES2015, ES7, ES2016, ES8, ES2017 e ES.Next**, **Tabela da compatibilidade**, **Usando Babel.js** e **Funcionalidades das versões ECMAScript 2015+** do **capítulo 2: visão geral sobre ECMAScript e TypeScript**. Todos os conteúdos estão presentes no livro **Estruturas de Dados e Algoritmos com JavaScript**
 
-### Dia 7:
+**Aprendizados**
 
-### Dia 8:
+Programação orientada a objetos em javascript:
+* criação e alteração dos valores de um objeto;
 
-### Dia 9:
+ECMAScript e TypeScript:
+* ECMAScript => versão a partir de 2015;
+* ECMAScript => padrão da linguagem javascript;
+* TypeScript => versão tipada do javascript;
 
-### Dia 10:
+**Código desenvolvido:**  [Programação orientada a objetos em javascript](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/quartoDia.js)
