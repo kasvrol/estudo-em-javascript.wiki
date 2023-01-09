@@ -23,11 +23,28 @@ Estudo do tópico **Programação orientada a objetos em javascript** do **capí
 **Aprendizados**
 
 Programação orientada a objetos em javascript:
-* criação e alteração dos valores de um objeto;
+* [criação e alteração dos valores de um objeto](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/quartoDia.js)
 
 ECMAScript e TypeScript:
 * ECMAScript => versão a partir de 2015;
 * ECMAScript => padrão da linguagem javascript;
 * TypeScript => versão tipada do javascript;
 
-**Código desenvolvido:**  [Programação orientada a objetos em javascript](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/quartoDia.js)
+
+| Ano da versão  |      corresponde a versão     |
+|----------------|-------------------------------|
+| ECMAScript 2015 |    ES6   |
+| ECMAScript 2016 |    ES7   |
+| ECMAScript 2017 |    ES7   |
+| ECMAScript 2018 |  ES.Next |
+
+
+Tabela da compatibilidade:
+* Apesar de lançada as versões do ecmascript alguns navegadores ainda não interpretam suas novas funcionalidades;
+* Enable experimental JavaScript features => habilitar novas funcionalidades no Edge
+
+Babel.js:
+* transpilador que converte a versão usada do ECMAScript para a versão ES5 (usada e aceita em todos navegadores, praticamente)
+
+Funcionalidades das versões ECMAScript 2015+:
+* [Escopo de variáveis](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/quartoDiaPartII.js)
