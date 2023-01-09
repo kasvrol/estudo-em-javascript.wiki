@@ -13,7 +13,7 @@ Dei meus primeiros passos no react native através da documentação do framewor
 * possui tags próprias para criação de componentes que facilitam muito a criação de telas;
 
 ### Link do repositório do projeto trabalhado:
-[reactNativePrimeirosPassos](https://github.com/kasvrol/reactNativePrimeirosPassos)
+[Primeiros passos no React Native ](https://github.com/kasvrol/reactNativePrimeirosPassos)
 
 ## Dia 4: 08 de janeiro de 2023
 
