@@ -29,12 +29,14 @@ Terminei meu primeiro projeto usando o framework React Native e estudei os tópi
 
 [Livro Part II](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/quintoDiaPartII.js)
 
-### Dia 6:
+### Dia 6: 11 de janeiro de 2023
 
 ### Progresso do dia:
-Estudei os tópicos **Trabalhando com getters e setters**, **Operador de expoencial** e **Executando módulos ES2015 no navegador e com Node.js** do **capítulo 2: visão geral sobre ECMAScript e TypeScript** do livro **Estruturas de Dados e Algoritmos com JavaScript** .
+Estudei os tópicos restantes do **capítulo 2: visão geral sobre ECMAScript e TypeScript** do livro **Estruturas de Dados e Algoritmos com JavaScript** .
 
 ### Aprendizados
-* Trabalhando com getters e setters:
-* Operador de expoencial:
-* Executando módulos ES2015 no navegador e com Node.js:
+* Trabalhando com getters e setters: podem ser usados para leitura e troca de valores da classe, mas no js não necessita disto para isso, é mais uma formalidade criada para o js;
+* Operador de expoencial: existe 3 modos de realizar uma operação expoencial;
+* TypeScript: Interfaces são incrivelmente úteis ao trabalhar com back, não é necessário declarar apenas a tipagem das funções ou variáveis, pode-se fazer uso de lógica dentro do arquivo de interfaces. Necessito ler uma documentação mais voltada a linguagem para compreender melhor suas funcionalidades.
+
+[Código desenvolvido a partir dos exemplos do livro](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/sextoDia.js)
