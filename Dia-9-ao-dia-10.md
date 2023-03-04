@@ -38,8 +38,6 @@ Estudei do tópico **ECMAScript 6 e as novas funcionalidades de array** até o t
 
 ### Link do repositório do projeto trabalhado:
 
-[Primeiros passos no React Native ](https://github.com/kasvrol/reactNativePrimeirosPassos)
-
 [Livro Part I](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/nonoDia.js)
 
 [Livro Part II](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/nonoDiaPartII.js)
