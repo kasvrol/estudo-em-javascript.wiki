@@ -1,4 +1,4 @@
-### Dia 7: 13/01/2023
+### Dia 07: 13/01/2023
 
 ### Progresso do dia:
 
@@ -26,7 +26,7 @@ Comecei a estudar o capítulo sobre Arrays do livro **Estrutura de dados e algor
 
 [Sétimo Dia: Livro Part II](https://github.com/kasvrol/100daysofcode-Javascript-2023/blob/main/src/assets/dia01aoDia10/setimoDiaPartII.js)
 
-### Dia 8: 28/02/2023
+### Dia 08: 28/02/2023
 
 ### Progresso do dia:
 

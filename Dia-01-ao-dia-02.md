@@ -1,38 +1,47 @@
-## Dia 1: 02 de janeiro de 2023
+## Dia 01: 02 de janeiro de 2023
 
 ### Progresso do dia:
+
 Refatorei o código do projeto "Paginação de lista" e adicionei funcionalidades a partir de regras de negócio.
 
 ### Aprendizados
 
 **Refatorando:**
-* Legibilidade do código usando menores funções com nomes semânticos;
-Requisição da API:
-* Mudança do arquivo pertencente ao componente para o arquivo-pai e transmitindo valores através de parâmetros;
+
+-   Legibilidade do código usando menores funções com nomes semânticos;
+    Requisição da API:
+-   Mudança do arquivo pertencente ao componente para o arquivo-pai e transmitindo valores através de parâmetros;
 
 **Regras de negócio:**
-* não deve existir opção de "próxima página" na última página;
-* não deve existir opção de "página anterior" na primeira página;
+
+-   não deve existir opção de "próxima página" na última página;
+-   não deve existir opção de "página anterior" na primeira página;
 
 ### Link do repositório do projeto trabalhado:
+
 [Paginação de lista](https://github.com/kasvrol/paginacao-de-lista-com-nextjs)
 
-## Dia 2: 03 de janeiro de 2023
+## Dia 02: 03 de janeiro de 2023
+
 ### Progresso do dia:
+
 Segui o roadmap a partir dos conhecimentos que eu não havia estudado anteriormente, os capítulos pelos quais passei foram: hoisting, primitive types, data structures, prototype inheritance.
 
 ### Aprendizados
 
 **Hoisting:**
-* O Hoisting permite que você execute funções antes das suas declarações;
+
+-   O Hoisting permite que você execute funções antes das suas declarações;
 
 **Primitive Types:**
-* Variaveis primitivas não podem ser modificadas, apenas alteradas. São primitivas: string, number, boolean, null e undefined;
-* Não primitivas podem ser modificadas a qualquer momento, como objeto e array.
+
+-   Variaveis primitivas não podem ser modificadas, apenas alteradas. São primitivas: string, number, boolean, null e undefined;
+-   Não primitivas podem ser modificadas a qualquer momento, como objeto e array.
 
 **Prototype Inheritance:**
-* Tipo de herança no javascript;
-* quando um objeto recebe outro objeto como herança, ele também herda suas respectivas chaves e valores como estão no objeto pai.
+
+-   Tipo de herança no javascript;
+-   quando um objeto recebe outro objeto como herança, ele também herda suas respectivas chaves e valores como estão no objeto pai.
 
 ### Código desenvolvido:
 
